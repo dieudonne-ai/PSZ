@@ -4,11 +4,11 @@ const fmt=n=>n.toLocaleString('en-US');
 document.getElementById('prices').innerHTML=PRICES.map(x=>`<div class="glass price reveal${x.best?' best':''}"><div class="t">${x.t}</div><div class="p">${fmt(x.p)} <small>UGX</small></div></div>`).join('');
 
 // Gallery: replace "src" with your photos in assets/images/
-const SHOTS=[{n:'PS5 stations',src:''},{n:'Multiplayer night',src:''},{n:'Tournament',src:''},{n:'The lounge',src:''},{n:'Controllers',src:''},{n:'Community',src:''}];
+const SHOTS=['PS5 stations','Multiplayer night','Tournament','The lounge','Controllers','Community'].map((n,i)=>({n,src:`assets/images/game-${i+1}.jpg`}));
 const grid=document.getElementById('grid'),lb=document.createElement('div');
 lb.className='lb';lb.innerHTML='<div class="lb-box glass"></div><button aria-label="Close">×</button>';document.body.appendChild(lb);
 const shade=i=>`linear-gradient(${135+i*25}deg,rgba(255,255,255,${.28-i*.03}),rgba(255,255,255,.04))`;
-const inner=(s,i)=>(s.src?`<img src="${s.src}" alt="${s.n}">`:'')+`<span>${s.n}</span>`;
+const inner=(s,i)=>(s.src?`<img src="${s.src}" alt="${s.n}" onerror="this.remove()">`:'')+`<span>${s.n}</span>`;
 SHOTS.forEach((s,i)=>{const d=document.createElement('button');d.className='tile glass reveal';d.style.background=shade(i);d.innerHTML=inner(s,i);
   d.onclick=()=>{const b=lb.querySelector('.lb-box');b.style.background=shade(i);b.innerHTML=inner(s,i);lb.classList.add('open')};grid.appendChild(d)});
 lb.onclick=e=>{if(e.target===lb||e.target.tagName==='BUTTON')lb.classList.remove('open')};
