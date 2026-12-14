@@ -1,0 +1,9 @@
+@media(max-width:860px){
+  .burger{display:block}
+  .nav nav{position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;padding:.8rem;border-radius:26px;background:rgba(25,25,25,.7);backdrop-filter:blur(26px) saturate(180%);border:1px solid rgba(255,255,255,.2);opacity:0;visibility:hidden;transform:translateY(-12px) scale(.97);transition:.3s}
+  .nav nav.open{opacity:1;visibility:visible;transform:none}
+  .nav nav a{padding:.9rem 1.2rem}
+  .trio,.duo{grid-template-columns:1fr}
+  .sec{padding:3.5rem 1rem}
+}
+@media(max-width:480px){.wa{right:10px;bottom:10px}.btn{width:100%;text-align:center}}

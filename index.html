@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlayStation Zone | Gaming lounge in Kansanga, Kampala</title>
+<meta name="description" content="PlayStation Zone is a PS5 gaming lounge in Kansanga, Kampala. Play, compete and connect.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="liquid"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="4" result="n"><animate attributeName="baseFrequency" dur="14s" values="0.012;0.02;0.012" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="40"/></filter></svg>
+
+<header class="nav glass" id="nav">
+  <a href="#home" class="brand"><img src="assets/logo/logo.png" alt="PlayStation Zone"></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#gaming">Gaming</a><a href="#pricing">Pricing</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-logo"><img src="assets/logo/logo.png" alt="PlayStation Zone logo"></div>
+  <h1>Your game. Your zone.</h1>
+  <p class="lead">A place to play, compete and connect.</p>
+  <a href="#gaming" class="btn">Explore our gaming experience</a>
+</section>
+
+<section id="about" class="sec">
+  <div class="glass panel reveal">
+    <h2>More than just gaming.</h2>
+    <p>PlayStation Zone is a gaming lounge in Kansanga, Kampala, created for gamers, friends and gaming enthusiasts who want a place to play, compete and connect.</p>
+    <p>Our goal is to give you an accessible, friendly space where you can enjoy console gaming, challenge your friends and join a growing gaming community. From casual sessions to competitive multiplayer, we are built around one idea: your game, your zone.</p>
+    <div class="trio">
+      <div class="glass tilt"><h3>Our vision</h3><p>To become the go-to gaming space in Kampala.</p></div>
+      <div class="glass tilt"><h3>Our mission</h3><p>To offer an accessible, welcoming gaming experience.</p></div>
+      <div class="glass tilt"><h3>Our services</h3><p>Console gaming, multiplayer and gaming sessions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gaming" class="sec">
+  <h2 class="center reveal">Gaming experience</h2>
+  <div class="duo">
+    <article class="glass tilt reveal"><h3>PS5 gaming</h3><p>Play on PS5 consoles with a sharp screen, a comfortable seat and a DualSense controller in your hands.</p></article>
+    <article class="glass tilt reveal"><h3>Multiplayer</h3><p>Bring your friends, split the screen or go online. Every session is better with someone to beat.</p></article>
+  </div>
+</section>
+
+<section id="pricing" class="sec">
+  <h2 class="center reveal">Simple and transparent pricing</h2>
+  <div class="prices" id="prices"></div>
+  <p class="center note">Prices in Ugandan shillings (UGX) per console.</p>
+</section>
+
+<section id="community" class="sec">
+  <div class="glass panel reveal">
+    <h2>Play. Compete. Connect.</h2>
+    <div class="trio">
+      <div class="glass tilt"><h3>Tournaments</h3><p>Regular competitions to test your skills against other players.</p></div>
+      <div class="glass tilt"><h3>Events</h3><p>Game nights and meetups for the whole community.</p></div>
+      <div class="glass tilt"><h3>Loyalty program</h3><p>Regular players earn rewards on their sessions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="sec">
+  <h2 class="center reveal">Gallery</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="contact" class="sec">
+  <h2 class="center reveal">Find your zone.</h2>
+  <div class="duo">
+    <div class="glass panel reveal">
+      <h3>Visit us</h3>
+      <p>Kansanga, near Kampala International University (KIU), Kampala, Uganda.</p>
+      <p><strong>Phone:</strong> <a href="tel:+256700000000">+256 700 000 000</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/256700000000" target="_blank" rel="noopener">+256 700 000 000</a></p>
+      <p><strong>Email:</strong> <a href="mailto:hello@playstationzone.com">hello@playstationzone.com</a></p>
+      <p><strong>Hours:</strong> Mon to Sun, 10:00 to 22:00</p>
+      <a class="btn" href="https://maps.google.com/?q=Kansanga+Kampala+International+University" target="_blank" rel="noopener">Open in Maps</a>
+    </div>
+    <form class="glass panel reveal" id="form" novalidate>
+      <h3>Send a message</h3>
+      <label>Name<input name="name" autocomplete="name"></label><small data-err="name"></small>
+      <label>Email<input name="email" type="email" autocomplete="email"></label><small data-err="email"></small>
+      <label>Message<textarea name="msg" rows="4"></textarea></label><small data-err="msg"></small>
+      <button class="btn" type="submit">Send message</button>
+      <p class="ok" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><img src="assets/logo/logo.png" alt="" class="foot-logo"><p>© <span id="y"></span> PlayStation Zone. Kansanga, Kampala.</p></footer>
+<a href="https://wa.me/256700000000" class="wa glass" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>
