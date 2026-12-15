@@ -28,6 +28,6 @@ form.onsubmit=e=>{e.preventDefault();let ok=true;
   if(!ok){out.textContent='';return}
   // Replace with a form service (Formspree, Web3Forms) to receive messages by email
   const t=encodeURIComponent(`Hello PlayStation Zone, I'm ${form.name.value}. ${form.msg.value}`);
-  window.open(`https://wa.me/256700000000?text=${t}`,'_blank');
+  window.open(`https://wa.me/256709987002?text=${t}`,'_blank');
   out.textContent='Message ready. Send it in WhatsApp.';form.reset()};
 document.getElementById('y').textContent=new Date().getFullYear();
